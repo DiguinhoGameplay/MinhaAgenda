@@ -1,0 +1,103 @@
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f4;
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    width: 450px;
+    margin: 50px auto;
+    text-align: center;
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.12);
+}
+
+h1 {
+    margin-bottom: 20px;
+    color: #333;
+}
+
+.taskInput {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+input {
+    flex: 1;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button {
+    padding: 8px 12px;
+    cursor: pointer;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+    transition: 0.2s ease;
+}
+
+button:hover {
+    opacity: 0.9;
+}
+
+.addBtn {
+    background-color: #007bff;
+    color: white;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 10px;
+    background-color: #fafafa;
+    padding: 10px;
+    border-radius: 8px;
+    border: 1px solid #e5e5e5;
+}
+
+.taskText {
+    text-align: left;
+    flex: 1;
+    color: #333;
+    word-break: break-word;
+}
+
+.actions {
+    display: flex;
+    gap: 5px;
+    margin-left: 10px;
+}
+
+.completeBtn {
+    background-color: #28a745;
+    color: white;
+}
+
+.editBtn {
+    background-color: #ffc107;
+    color: #222;
+}
+
+.deleteBtn {
+    background-color: #dc3545;
+    color: white;
+}
+
+.completed {
+    text-decoration: line-through;
+    color: gray;
+}
